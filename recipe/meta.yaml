@@ -3,7 +3,7 @@
 
 package:
   name: r-ksamples
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 629d2dca3d4bdeb6ab4e9fcd1793f89e04f050bcd8bbc06bb179a392d0409eb7
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
